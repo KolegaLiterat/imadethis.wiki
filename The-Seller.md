@@ -1,8 +1,8 @@
 ##### Long story short
 
-„The Seller” was made in - approximately - 18 hours in PyGame. It was a game jam project ([PyWeek 29](https://pyweek.org)) that was finished, but never send. Why? Well, I didn’t had enough time to properly test game, because I had to learn how to code in PyGame, I never used it before, and I found two game breaking error. I fixed them, but game jam was already finished and I couldn’t send my code.
+„The Seller” was made in - approximately - 18 hours in PyGame. It was a game jam project ([PyWeek 29](https://pyweek.org)) that was finished, but never send. Why? Well, I didn’t have enough time to properly test game, because I had to learn how to code in PyGame, I never used it before, and I found two game breaking errors. I fixed them, but game jam was already finished and I couldn’t send my code.
 
-Nevertheless I decided to publish game in my repo. It’s finished project, it’s working, maybe someone will find something useful in code.
+Nevertheless, I decided to publish game in my repo. It’s finished project, it’s working, maybe someone will find something useful in code.
 
 ##### Requirements
 
