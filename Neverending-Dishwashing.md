@@ -16,3 +16,5 @@ I used [Kenny's Assets](https://www.kenney.nl/assets). Check link and support th
 1. Click on specific action to clean dish.
 2. When action from queue triggers, it disappears.
 3. Remember to pay attention to your empty slots! 
+
+![](https://github.com/KolegaLiterat/imadethis/blob/master/neverendingDishwashing/game_screen.png)
